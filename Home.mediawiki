@@ -1,0 +1,8 @@
+Welcome to the MI-2019A wiki!
+
+人工智能产业
+
+Python TensorFlow 
+
+[[蓝牙设备-语音指令]]
+
